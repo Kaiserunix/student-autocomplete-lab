@@ -10,7 +10,7 @@
 [![VS Code](https://img.shields.io/badge/VS%20Code-%5E1.93.0-2c2c32?style=flat-square)](package.json)
 [![OJ Support](https://img.shields.io/badge/OJ-6%20Platforms-2ea043?style=flat-square)](#supported-online-judges)
 [![Languages](https://img.shields.io/badge/Langs-C%2B%2B%20%7C%20Python%20%7C%20C%20%7C%20Rust%20%7C%20Java-3794ff?style=flat-square)](#3-minute-quick-start)
-[![License](https://img.shields.io/badge/license-MIT-6e7681?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square)](LICENSE)
 
 [3-Minute Quick Start](#3-minute-quick-start) · [How Anti-Spoiler Works](#why-not-give-the-full-answer) · [6 Supported Judges](#supported-online-judges) · [Optional AI Setup](#optional-ai-setup) · [FAQ](#faq)
 
@@ -165,4 +165,4 @@ src/
 
 ## License
 
-[MIT](LICENSE) © 2026 [Kaiserunix](https://github.com/Kaiserunix)
+[MITNC-1.0](LICENSE) © 2026 [Kaiserunix](https://github.com/Kaiserunix)
